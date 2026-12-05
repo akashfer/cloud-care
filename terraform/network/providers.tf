@@ -13,7 +13,7 @@ terraform {
   # Store THIS folder's state in the S3 bucket we created in Doc 06.
   # `key` is the path inside the bucket — unique per component (state isolation).
   backend "s3" {
-    bucket         = "cloudcare-tfstate-670794226080"
+    bucket         = "cloudcare-tfstate-298434186936"
     key            = "network/terraform.tfstate"
     region         = "ap-south-1"
     dynamodb_table = "cloudcare-tf-locks"
