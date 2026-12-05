@@ -15,7 +15,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "cloudcare-tfstate-670794226080"
+    bucket         = "cloudcare-tfstate-298434186936"
     key            = "database/terraform.tfstate"
     region         = "ap-south-1"
     dynamodb_table = "cloudcare-tf-locks"

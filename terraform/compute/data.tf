@@ -5,7 +5,7 @@
 data "terraform_remote_state" "network" {
   backend = "s3"
   config = {
-    bucket = "cloudcare-tfstate-670794226080"
+    bucket = "cloudcare-tfstate-298434186936"
     key    = "network/terraform.tfstate"
     region = "ap-south-1"
   }
@@ -34,7 +34,7 @@ data "aws_caller_identity" "current" {}
 data "terraform_remote_state" "database" {
   backend = "s3"
   config = {
-    bucket = "cloudcare-tfstate-670794226080"
+    bucket = "cloudcare-tfstate-298434186936"
     key    = "database/terraform.tfstate"
     region = "ap-south-1"
   }

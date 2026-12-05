@@ -14,10 +14,10 @@ resource "aws_autoscaling_group" "app" {
     version = "$Latest"
   }
 
-  # For now, use EC2 status checks for health. Doc 10 upgrades this to "ELB" so
-  # the ALB's HTTP health check decides whether an instance is healthy.
-  health_check_type         = "EC2"
-  health_check_grace_period = 60
+  # Use the ALB's HTTP health check to decide instance health (not just "is the
+  # VM powered on") — catches the "app crashed but VM alive" case too.
+  health_check_type         = "ELB"
+  health_check_grace_period = 90
 
   # Tag every launched instance (propagate_at_launch) so they show your project.
   tag {
